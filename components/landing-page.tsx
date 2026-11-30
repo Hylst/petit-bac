@@ -307,7 +307,7 @@ export function LandingPage({ onNavigate }: LandingPageProps) {
           <div className="flex items-center gap-1.5 text-xs text-muted-foreground/60 font-sans">
             <span>{"Cree par"}</span>
             <a
-              href="mailto:geoffroy.streit@gmail.com"
+              href="mailto:geoffroy.streit@ik.me"
               className="inline-flex items-center gap-1 text-muted-foreground/80 hover:text-primary transition-colors underline-offset-2 hover:underline"
             >
               <Mail className="h-3 w-3" />
