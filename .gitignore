@@ -1,0 +1,18 @@
+node_modules/
+.next/
+out/
+.DS_Store
+*.log
+.env*
+!.env.example
+*.tsbuildinfo
+
+# fichiers locaux d agents, jamais publies
+.opencode/
+.claude/
+.agents/
+CLAUDE.md
+AGENTS.md
+
+# archives de travail
+*.zip

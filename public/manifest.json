@@ -1,0 +1,30 @@
+{
+  "name": "Le Petit Bac",
+  "short_name": "Petit Bac",
+  "description": "Jeu du Petit Bac : trouvez des mots pour chaque catégorie commençant par la lettre tirée au sort.",
+  "start_url": "/petit-bac/",
+  "display": "standalone",
+  "background_color": "#FAFAF8",
+  "theme_color": "#E8652D",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "games",
+    "entertainment"
+  ],
+  "lang": "fr",
+  "scope": "/petit-bac/"
+}
