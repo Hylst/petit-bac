@@ -46,12 +46,6 @@ export const metadata: Metadata = {
     icon: [{ url: "/petit-bac/favicon.png", sizes: "32x32", type: "image/png" }],
     apple: "/petit-bac/apple-touch-icon.png",
   },
-  manifest: "/petit-bac/manifest.json",
-  appleWebApp: {
-    capable: true,
-    statusBarStyle: "default",
-    title: "Petit Bac",
-  },
   keywords: ["petit bac", "jeu de mots", "stop", "bac", "jeu", "famille"],
 }
 
