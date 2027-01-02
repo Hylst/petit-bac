@@ -242,7 +242,7 @@ export function LandingPage({ onNavigate }: LandingPageProps) {
             >
               <Zap className="mr-2.5 h-5 w-5 text-accent-foreground" />
               Partie rapide
-              <span className="ml-2 text-xs font-sans text-muted-foreground">2 manches, 60 s</span>
+              <span className="ml-2 text-xs font-sans">2 manches, 60 s</span>
             </Button>
           </motion.div>
 
@@ -304,7 +304,7 @@ export function LandingPage({ onNavigate }: LandingPageProps) {
           <p className="text-sm text-muted-foreground font-sans">
             Jouez seul, entre amis ou contre l{"'"}IA
           </p>
-          <div className="flex items-center gap-1.5 text-xs text-muted-foreground/60 font-sans">
+          <div className="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5 text-xs text-muted-foreground/60 font-sans">
             <span>{"Cree par"}</span>
             <a
               href="mailto:geoffroy.streit@ik.me"
@@ -313,6 +313,7 @@ export function LandingPage({ onNavigate }: LandingPageProps) {
               <Mail className="h-3 w-3" />
               Geoffroy Streit
             </a>
+            <span className="text-muted-foreground/60">· Graphismes générés par IA</span>
           </div>
   </motion.div>
   </motion.div>
